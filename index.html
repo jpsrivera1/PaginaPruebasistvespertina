@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapStyle - Tienda de Gorras</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <div class="logo">
+            <h1>CapStyle</h1>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Sección de Inicio con slider de imágenes -->
+    <section id="inicio" class="hero">
+        <div class="slider-container">
+            <div class="slider">
+                <!-- Las imágenes se cargarán aquí con JavaScript -->
+            </div>
+            <div class="slider-text">
+                <h2>Las Mejores Gorras de Guatemala</h2>
+                <p>Calidad, estilo y comodidad en un solo lugar</p>
+                <a href="#productos" class="btn">Ver Productos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h3>Nuestra Historia</h3>
+                    <p>CapStyle nació en 2018 en Flores, Petén, con la visión de ofrecer gorras de alta calidad con diseños únicos que representen la cultura guatemalteca. Lo que comenzó como un pequeño emprendimiento familiar se ha convertido en una marca reconocida a nivel nacional.</p>
+                    <h3>Nuestra Misión</h3>
+                    <p>Proporcionar gorras de la más alta calidad que combinen estilo, comodidad y durabilidad, ofreciendo diseños exclusivos que permitan a nuestros clientes expresar su personalidad.</p>
+                    <h3>Nuestra Visión</h3>
+                    <p>Convertirnos en la marca líder de gorras en Guatemala, innovando constantemente en diseños y materiales, mientras mantenemos un fuerte compromiso con la sostenibilidad y la producción local.</p>
+                </div>
+                <div class="nosotros-values">
+                    <h3>Nuestros Valores</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Calidad en cada detalle</li>
+                        <li><i class="fas fa-check-circle"></i> Innovación constante</li>
+                        <li><i class="fas fa-check-circle"></i> Atención personalizada</li>
+                        <li><i class="fas fa-check-circle"></i> Compromiso con el medio ambiente</li>
+                        <li><i class="fas fa-check-circle"></i> Apoyo a talentos locales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Envíos a Todo el País</h3>
+                    <p>Realizamos envíos a todos los departamentos de Guatemala con seguimiento en tiempo real.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Personalización de Gorras</h3>
+                    <p>Crea tu diseño único y nosotros lo plasmamos en tu gorra favorita.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Ventas al Mayor</h3>
+                    <p>Ofrecemos precios especiales para compras al por mayor, ideal para negocios.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-store"></i>
+                    <h3>Tienda Física</h3>
+                    <p>Visita nuestra tienda en Flores, Petén y conoce todos nuestros productos.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Garantía de Cambio</h3>
+                    <p>30 días de garantía para cambios y devoluciones sin complicaciones.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Atención Personalizada</h3>
+                    <p>Te asesoramos para que encuentres la gorra perfecta para tu estilo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Productos -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="deportivas">Deportivas</button>
+                <button class="filter-btn" data-filter="casuales">Casuales</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+            <div class="productos-grid">
+                <!-- Los productos se cargarán aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Promociones -->
+    <section class="promociones">
+        <div class="container">
+            <div class="promo-banner">
+                <h2>¡ENVÍOS GRATIS A TODO GUATEMALA!</h2>
+                <p>En compras mayores a Q.300</p>
+                <p>Utiliza el código: <span>CAPFREE</span></p>
+                <a href="#productos" class="btn">Comprar Ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Ubicación</h3>
+                        <p>Calle Principal, Zona 1</p>
+                        <p>Flores, Petén, Guatemala</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Teléfono</h3>
+                        <p>(502) 7926-1234</p>
+                        <p>WhatsApp: +502 5555-1234</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Correo</h3>
+                        <p>info@capstyle.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horario</h3>
+                        <p>Lunes a Viernes: 9:00 - 19:00</p>
+                        <p>Sábado: 10:00 - 17:00</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nombre" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefono" placeholder="Teléfono (opcional)">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <h3>Encuéntranos</h3>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15282.696108414949!2d-89.89357592666307!3d16.932442617635766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f61cd0998797a61%3A0x9dfb62ae80a88fa2!2sFlores%2C%20Guatemala!5e0!3m2!1ses!2sgt!4v1696131234567!5m2!1ses!2sgt" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>CapStyle</h2>
+                    <p>Las mejores gorras de Guatemala</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Suscríbete</h3>
+                    <p>Recibe nuestras promociones y novedades</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button type="submit" class="btn">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CapStyle - Todos los derechos reservados | Diseñado con ❤️ en Flores, Petén</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
